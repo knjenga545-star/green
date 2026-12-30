@@ -5,11 +5,12 @@ import { Icon } from "./ui";
 const LINKS = [
   { href: "#powers", label: "Powers" },
   { href: "#forge", label: "Forge" },
+  { href: "#suit", label: "Suit" },
+  { href: "#bases", label: "Bases" },
   { href: "#bearers", label: "Ring Bearers" },
   { href: "#invasion", label: "Invasion" },
+  { href: "#miraculous", label: "Miraculous" },
   { href: "#install", label: "Install" },
-  { href: "#files", label: "Files" },
-  { href: "#changelog", label: "Changelog" },
 ];
 
 export function Nav({ onDownload }: { onDownload: () => void }) {
@@ -60,7 +61,7 @@ export function Nav({ onDownload }: { onDownload: () => void }) {
             <a
               key={link.href}
               href={link.href}
-              className="rounded-full px-3.5 py-2 text-[13px] font-medium text-fog transition-colors hover:bg-emerald/8 hover:text-white"
+              className="rounded-full px-2.5 py-2 text-[12.5px] font-medium text-fog transition-colors hover:bg-emerald/8 hover:text-white"
             >
               {link.label}
             </a>
@@ -70,7 +71,7 @@ export function Nav({ onDownload }: { onDownload: () => void }) {
         <div className="flex items-center gap-2.5">
           <span className="hidden items-center gap-2 rounded-full border border-emerald/20 bg-emerald/5 px-3 py-1.5 font-mono text-[10px] tracking-wider text-emerald-soft xl:inline-flex">
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald" />
-            v2.4.1
+            v2.5.0
           </span>
           <button
             type="button"
@@ -115,7 +116,7 @@ export function Nav({ onDownload }: { onDownload: () => void }) {
             className="mt-4 flex w-full items-center justify-center gap-2 rounded-full bg-emerald px-5 py-3 font-display text-sm font-semibold text-[#04120b]"
           >
             <Icon name="download" className="h-4 w-4" strokeWidth={2} />
-            Download v2.4.1
+            Download v2.5.0
           </button>
         </div>
       )}

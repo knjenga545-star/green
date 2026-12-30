@@ -25,7 +25,10 @@ type IconName =
   | "flame"
   | "cube"
   | "book"
-  | "wrench";
+  | "wrench"
+  | "home"
+  | "gem"
+  | "cat";
 
 const PATHS: Record<IconName, ReactNode> = {
   ring: (
@@ -149,6 +152,25 @@ const PATHS: Record<IconName, ReactNode> = {
     <>
       <path d="M15.5 3a5.5 5.5 0 0 0-5 7.7L3 18.2 5.8 21l7.5-7.5A5.5 5.5 0 1 0 15.5 3Z" />
       <circle cx="16.5" cy="7.5" r="1.4" />
+    </>
+  ),
+  home: (
+    <>
+      <path d="M3.5 11 12 3.5 20.5 11" />
+      <path d="M6 9.5V20h12V9.5" />
+      <path d="M10 20v-5.5h4V20" />
+    </>
+  ),
+  gem: (
+    <>
+      <path d="M6.5 3h11l3 6-8.5 12L3.5 9Z" />
+      <path d="M3.5 9h17M9 3l3 6 3-6M12 9v12" />
+    </>
+  ),
+  cat: (
+    <>
+      <path d="M5 9 4 3.5 9 6.5h6l5-3L19 9v5.5a7 7 0 0 1-14 0Z" />
+      <path d="M9 12.5h.01M15 12.5h.01M10 16.5h4" />
     </>
   ),
 };

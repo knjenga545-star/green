@@ -1,22 +1,26 @@
 import { useState } from "react";
+import packageUrl from "../assets/EmeraldProtocol_v2.5.0_Files.zip?url";
 import iniText from "../assets/modpkg/Emerald.ini?raw";
 import fxtText from "../assets/modpkg/emerald.fxt?raw";
 import batText from "../assets/modpkg/install_emerald.bat?raw";
 import { cn } from "../utils/cn";
 import { CopyButton, Icon, SectionHeading } from "./ui";
 
-const HASH = "4256cdd3e3246eb9a3da3623f09025996212f5e9cebf10ab258ab1cee61fed00";
+const HASH = "738067969dad6675c5cf04f892a6b38133b10f6c72da5697b58140bce52ffc5e";
 
 const TREE = [
-  { path: "Emerald.ini", size: "0.9 KB", note: "Limit Adjuster profile" },
-  { path: "emerald.fxt", size: "0.8 KB", note: "18 custom text keys" },
+  { path: "Emerald.ini", size: "1.0 KB", note: "Limit Adjuster profile" },
+  { path: "emerald.fxt", size: "1.3 KB", note: "36 custom text keys" },
   { path: "install_emerald.bat", size: "1.7 KB", note: "Copies files + backup" },
   { path: "uninstall_emerald.bat", size: "0.8 KB", note: "Restores your backup" },
+  { path: "emerald/data/suits.txt", size: "1.1 KB", note: "6 suits + perks" },
+  { path: "emerald/data/bases.txt", size: "1.3 KB", note: "6 dwellable bases" },
+  { path: "emerald/data/miraculous.txt", size: "1.5 KB", note: "10 jewel powers" },
   { path: "emerald/data/constructs.txt", size: "0.9 KB", note: "12 constructs + stats" },
   { path: "emerald/data/campaign.txt", size: "1.0 KB", note: "9 worlds + unlock rules" },
   { path: "emerald/data/controls.txt", size: "0.4 KB", note: "Default keybinds" },
-  { path: "README_FIRST.txt", size: "2.2 KB", note: "Install guide" },
-  { path: "BUILD_NOTES.txt", size: "1.6 KB", note: "What is / is not included" },
+  { path: "README_FIRST.txt", size: "3.3 KB", note: "Install guide" },
+  { path: "BUILD_NOTES.txt", size: "2.0 KB", note: "What is / is not included" },
 ];
 
 const TABS = [
@@ -79,12 +83,12 @@ export function FilePackage() {
                 </span>
                 <div>
                   <p className="font-mono text-[9px] tracking-[0.18em] text-emerald/70 uppercase">
-                    Package · v2.4.1
+                    Package · v2.5.0
                   </p>
                   <h3 className="mt-1 font-display text-lg leading-tight font-semibold break-all text-white">
-                    EmeraldProtocol_v2.4.1_Files.zip
+                    EmeraldProtocol_v2.5.0_Files.zip
                   </h3>
-                  <p className="mt-1 font-mono text-[10px] text-fog">6.6 KB · 10 files · ZIP</p>
+                  <p className="mt-1 font-mono text-[10px] text-fog">9.7 KB · 13 files · ZIP</p>
                 </div>
               </div>
             </div>
@@ -105,8 +109,8 @@ export function FilePackage() {
             </div>
 
             <a
-              href="#"
-              download="EmeraldProtocol_v2.4.1_Files.zip"
+              href={packageUrl}
+              download="EmeraldProtocol_v2.5.0_Files.zip"
               className="mt-4 flex w-full items-center justify-center gap-2 rounded-full bg-emerald px-4 py-3 font-display text-sm font-semibold text-[#04120b] shadow-[0_0_30px_-12px_rgba(43,255,155,0.9)] transition hover:bg-emerald-soft"
             >
               <Icon name="download" className="h-4 w-4" strokeWidth={2.2} />

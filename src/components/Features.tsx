@@ -32,6 +32,24 @@ const POWERS = [
     body: "Deploy Bastion Domes, open evacuation corridors and command allied ring bearers. Save civilians to raise the city's willpower rating — and unlock the Emerald Dawn ending.",
   },
   {
+    icon: "shield" as const,
+    title: "Holder Suit",
+    tag: "6 frames · custom weave",
+    body: "Six suits with their own defence, flight, charge and stealth ratings. Recolour the weave, pick an emblem, and equip a perk that changes how you fight.",
+  },
+  {
+    icon: "home" as const,
+    title: "Dwellable Bases",
+    tag: "6 properties",
+    body: "Buy safehouses from Ganton to Mount Chiliad. Bases recharge the ring faster, store constructs, house ring bearers, and set your default residence.",
+  },
+  {
+    icon: "gem" as const,
+    title: "Miraculous Protocol",
+    tag: "10 jewel powers",
+    body: "A second power source: Cat Noir's ring and Ladybug's earrings. Cataclysm, Lucky Charm, the Miraculous Ladybug cure, transformation and both kwami.",
+  },
+  {
     icon: "wrench" as const,
     title: "Crash-Safe by Design",
     tag: "Limit Adjuster tuned",

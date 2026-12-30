@@ -96,7 +96,7 @@ const STEPS: Step[] = [
     label: "The files",
     title: "Drop the package into your game",
     intro:
-      "Extract EmeraldProtocol_v2.4.1_Files.zip next to your game folder and run install_emerald.bat. It copies Emerald.ini, emerald.fxt and the emerald/ data folder, and backs up gta_sa.exe first.",
+      "Extract EmeraldProtocol_v2.5.0_Files.zip next to your game folder and run install_emerald.bat. It copies Emerald.ini, emerald.fxt and the emerald/ data folder, and backs up gta_sa.exe first.",
     items: [
       {
         title: "Extract the zip",
@@ -129,7 +129,7 @@ const STEPS: Step[] = [
     items: [
       {
         title: "Watch for the link message",
-        body: "Look for “EMERALD PROTOCOL v2.4.1 · LIMIT ADJUSTER PROFILE OK” in the corner of the loading screen.",
+        body: "Look for “EMERALD PROTOCOL v2.5.0 · LIMIT ADJUSTER PROFILE OK” in the corner of the loading screen.",
       },
       {
         title: "Press Q to open the construct wheel",

@@ -736,13 +736,29 @@ export const KEYBINDS = [
   { key: "TAB", action: "Ring bearer command menu" },
   { key: "M", action: "Open the invasion campaign map" },
   { key: "V", action: "Summon the Oan Interceptor" },
+  { key: "J", action: "Suit wheel — swap frames and colours" },
+  { key: "K", action: "Transform (Miraculous protocol)" },
+  { key: "B", action: "Base menu — buy, dwell, station allies" },
+  { key: "N", action: "Toggle power source (ring / jewels)" },
 ];
 
 export const CHANGELOG = [
   {
+    version: "v2.5.0",
+    date: "28 Mar 2026",
+    tag: "Current",
+    title: "Suits, bases & the Miraculous",
+    items: [
+      "Holder suit system: six frames with custom colours, emblems, stat ratings and unique perks.",
+      "Dwellable bases: six safehouses across Los Santos, San Fierro, Las Venturas and the countryside.",
+      "Miraculous protocol: Cat Noir's ring and Ladybug's earrings with all ten powers, kwami AI and transformation.",
+      "Emerald.ini now exposes SuitSystem, BaseSystem and MiraculousSystem switches.",
+    ],
+  },
+  {
     version: "v2.4.1",
     date: "12 Mar 2026",
-    tag: "Current",
+    tag: "Update",
     title: "Willpower Engine rebalance",
     items: [
       "Ring charge drain reduced 18% while airborne — flight no longer eats a full charge crossing Los Santos.",
@@ -843,4 +859,413 @@ export const REQUIREMENTS = [
   { label: "ASI Loader (Ultimate ASI Loader v1)", note: "Ships with the installer", ok: true },
   { label: "CLEO 4.4", note: "Optional — only for third-party mods", ok: false },
   { label: "ENB / ReShade", note: "Disable during install, re-enable after", ok: false },
+];
+
+/* ------------------------------------------------------------------ */
+/*  HOLDER SUIT SYSTEM                                                 */
+/* ------------------------------------------------------------------ */
+
+export type EmblemId = "lantern" | "star" | "bolt" | "shield" | "ladybug" | "wing";
+
+export type Suit = {
+  id: string;
+  name: string;
+  role: string;
+  description: string;
+  defense: number;
+  flight: number;
+  charge: number;
+  stealth: number;
+  perk: string;
+  unlock: string;
+  color: string;
+  emblem: EmblemId;
+};
+
+export const SUITS: Suit[] = [
+  {
+    id: "classic",
+    name: "Classic Oan",
+    role: "Balanced field suit",
+    description:
+      "The standard-issue Green Lantern suit. Woven hard-light over a kevlar underlayer, with a chest battery that feeds the ring directly.",
+    defense: 70,
+    flight: 80,
+    charge: 75,
+    stealth: 40,
+    perk: "+10% ring recharge while grounded",
+    unlock: "Starter suit",
+    color: "emerald",
+    emblem: "lantern",
+  },
+  {
+    id: "vanguard",
+    name: "Vanguard",
+    role: "Assault plating",
+    description:
+      "Layered emerald plating built for the Rannian siege. Heavier, louder, and very hard to put down.",
+    defense: 88,
+    flight: 65,
+    charge: 70,
+    stealth: 35,
+    perk: "25% less explosive damage",
+    unlock: "Clear Rann",
+    color: "teal",
+    emblem: "shield",
+  },
+  {
+    id: "warden",
+    name: "Warden",
+    role: "Defence & rescue",
+    description:
+      "A support suit with an oversized dome projector and a medical weave. Built to keep civilians alive, not to win fights.",
+    defense: 96,
+    flight: 55,
+    charge: 85,
+    stealth: 30,
+    perk: "Bastion Domes cost 20% less charge",
+    unlock: "Clear Okaara",
+    color: "ice",
+    emblem: "wing",
+  },
+  {
+    id: "nightfall",
+    name: "Nightfall",
+    role: "Stealth operations",
+    description:
+      "A light-absorbing suit that bends the ring's glow into a narrow cone. Hostile scanners read you as empty air.",
+    defense: 55,
+    flight: 90,
+    charge: 60,
+    stealth: 96,
+    perk: "Undetectable by hostile scanners",
+    unlock: "Clear Nok",
+    color: "violet",
+    emblem: "bolt",
+  },
+  {
+    id: "solar",
+    name: "Solar Flare",
+    role: "Charge amplification",
+    description:
+      "Gold-threaded conduits run from the chest battery to every construct emitter. At full charge, it hits like a small sun.",
+    defense: 60,
+    flight: 85,
+    charge: 98,
+    stealth: 45,
+    perk: "+25% construct damage at full charge",
+    unlock: "Clear Mogo",
+    color: "gold",
+    emblem: "star",
+  },
+  {
+    id: "miraculous",
+    name: "Miraculous Hybrid",
+    role: "Jewel-forged",
+    description:
+      "A suit grown from the Miraculous jewels and the ring at the same time. Half hard-light, half miracle, entirely unstable.",
+    defense: 75,
+    flight: 88,
+    charge: 80,
+    stealth: 85,
+    perk: "Unlocks the Miraculous power source",
+    unlock: "Own 2 bases + clear Zamaron",
+    color: "crimson",
+    emblem: "ladybug",
+  },
+];
+
+export const SUIT_COLORS = [
+  { id: "emerald", label: "Emerald", value: "#2bff9b" },
+  { id: "teal", label: "Teal", value: "#2ee6c8" },
+  { id: "violet", label: "Violet", value: "#a78bfa" },
+  { id: "crimson", label: "Crimson", value: "#ff5d6c" },
+  { id: "gold", label: "Gold", value: "#ffcf5c" },
+  { id: "ice", label: "Ice", value: "#9fe8ff" },
+];
+
+export const EMBLEMS: { id: EmblemId; label: string }[] = [
+  { id: "lantern", label: "Lantern" },
+  { id: "star", label: "Star" },
+  { id: "bolt", label: "Bolt" },
+  { id: "shield", label: "Shield" },
+  { id: "ladybug", label: "Ladybug" },
+  { id: "wing", label: "Wing" },
+];
+
+/* ------------------------------------------------------------------ */
+/*  DWELLABLE BASES                                                    */
+/* ------------------------------------------------------------------ */
+
+export type Base = {
+  id: string;
+  name: string;
+  city: string;
+  region: string;
+  cost: number;
+  capacity: number;
+  recharge: number;
+  storage: number;
+  garage: number;
+  features: string[];
+  description: string;
+  x: number;
+  y: number;
+};
+
+export const BASES: Base[] = [
+  {
+    id: "grove",
+    name: "Grove Street Safehouse",
+    city: "Los Santos",
+    region: "Ganton",
+    cost: 0,
+    capacity: 2,
+    recharge: 1,
+    storage: 20,
+    garage: 2,
+    features: ["Ring charger", "Weapon locker", "Ally cots"],
+    description:
+      "The old Johnson house. A ring charger bolted to the porch, a weapon locker under the stairs, and enough room for two ring bearers. It is not much, but it is home.",
+    x: 52,
+    y: 78,
+  },
+  {
+    id: "embassy",
+    name: "Vinewood Oan Embassy",
+    city: "Los Santos",
+    region: "Vinewood",
+    cost: 250000,
+    capacity: 4,
+    recharge: 1.4,
+    storage: 60,
+    garage: 4,
+    features: ["Central Battery uplink", "Construct lab", "Med bay"],
+    description:
+      "A hilltop mansion wired directly into the Central Battery. The construct lab can print blueprints overnight, and the med bay keeps ring bearers in the fight.",
+    x: 44,
+    y: 64,
+  },
+  {
+    id: "ringworks",
+    name: "Doherty Ring Works",
+    city: "San Fierro",
+    region: "Doherty",
+    cost: 400000,
+    capacity: 3,
+    recharge: 1.2,
+    storage: 45,
+    garage: 6,
+    features: ["Vehicle construct bay", "Drone workshop", "Paint booth"],
+    description:
+      "A garage with a hard-light vehicle bay in the back. Zero builds drones here, and the paint booth can recolour a construct mid-flight.",
+    x: 20,
+    y: 50,
+  },
+  {
+    id: "suite",
+    name: "The Emerald Suite",
+    city: "Las Venturas",
+    region: "The Strip",
+    cost: 750000,
+    capacity: 5,
+    recharge: 1.6,
+    storage: 80,
+    garage: 5,
+    features: ["Penthouse", "Casino cover", "Ally quarters"],
+    description:
+      "The top floor of a casino that does not officially exist. Five ally quarters, a private garage, and a very good reason for the mafia to leave you alone.",
+    x: 76,
+    y: 30,
+  },
+  {
+    id: "farm",
+    name: "Truth's Farm",
+    city: "Countryside",
+    region: "Angel Pine",
+    cost: 120000,
+    capacity: 3,
+    recharge: 1.8,
+    storage: 50,
+    garage: 3,
+    features: ["Willpower garden", "Mystic lab", "Safehouse"],
+    description:
+      "Emerald crops grow in rows behind the barn. The ring recharges faster here than anywhere else in the state, and nobody asks questions.",
+    x: 40,
+    y: 40,
+  },
+  {
+    id: "anchorage",
+    name: "Oa Anchorage",
+    city: "Countryside",
+    region: "Mount Chiliad",
+    cost: 1200000,
+    capacity: 8,
+    recharge: 2.2,
+    storage: 120,
+    garage: 8,
+    features: ["Orbital uplink", "Construct foundry", "Ally barracks"],
+    description:
+      "A buried Oan relay station under Mount Chiliad. The foundry can build anything in the manifest, and the barracks house the whole Corps.",
+    x: 58,
+    y: 20,
+  },
+];
+
+/* ------------------------------------------------------------------ */
+/*  MIRACULOUS JEWEL PROTOCOL                                          */
+/* ------------------------------------------------------------------ */
+
+export type MiraculousPower = {
+  id: string;
+  name: string;
+  jewel: "Cat Noir's Ring" | "Ladybug's Earrings" | "Both jewels";
+  kwami: "Plagg" | "Tikki" | "Plagg & Tikki";
+  type: "Destruction" | "Creation" | "Healing" | "Support" | "Transformation";
+  cooldown: number;
+  description: string;
+  effect: string;
+  icon: "flame" | "spark" | "shield" | "ring" | "orbit" | "target" | "search" | "bolt" | "gem" | "users";
+};
+
+export const MIRACULOUS_POWERS: MiraculousPower[] = [
+  {
+    id: "cataclysm",
+    name: "Cataclysm",
+    jewel: "Cat Noir's Ring",
+    kwami: "Plagg",
+    type: "Destruction",
+    cooldown: 60,
+    description:
+      "Touch anything and it corrodes to dust. Vehicles, barricades, alien armour — one use per transformation, and it never misses.",
+    effect: "Instantly destroys the target object or hostile.",
+    icon: "flame",
+  },
+  {
+    id: "lucky-charm",
+    name: "Lucky Charm",
+    jewel: "Ladybug's Earrings",
+    kwami: "Tikki",
+    type: "Creation",
+    cooldown: 90,
+    description:
+      "Summons a random object that solves the current situation. The forge decides what you need — a key, a grapple, a very specific wrench.",
+    effect: "Spawns a mission-critical item or tool.",
+    icon: "spark",
+  },
+  {
+    id: "miraculous-ladybug",
+    name: "Miraculous Ladybug",
+    jewel: "Ladybug's Earrings",
+    kwami: "Tikki",
+    type: "Healing",
+    cooldown: 120,
+    description:
+      "A swarm of ladybugs sweeps the battlefield, repairing every wall, vehicle and ally. The siege resets. Nothing is lost.",
+    effect: "Full heal, revive allies, reset the siege.",
+    icon: "shield",
+  },
+  {
+    id: "transformation",
+    name: "Transformation",
+    jewel: "Both jewels",
+    kwami: "Plagg & Tikki",
+    type: "Transformation",
+    cooldown: 300,
+    description:
+      "Suit up. The Miraculous form boosts every stat and unlocks the full moveset for five minutes. The kwami rides along.",
+    effect: "+40% all stats, cosmetic suit change.",
+    icon: "ring",
+  },
+  {
+    id: "kwami-bond",
+    name: "Kwami Bond",
+    jewel: "Both jewels",
+    kwami: "Plagg & Tikki",
+    type: "Support",
+    cooldown: 45,
+    description:
+      "Your kwami lends a burst of energy. Plagg adds destruction, Tikki adds creation, and both complain about snacks.",
+    effect: "Refills 30% of your power charge.",
+    icon: "orbit",
+  },
+  {
+    id: "akuma-purify",
+    name: "Akuma Purification",
+    jewel: "Ladybug's Earrings",
+    kwami: "Tikki",
+    type: "Creation",
+    cooldown: 75,
+    description:
+      "Cleanses a corrupted NPC or hostile, burning away the dark energy and leaving an ally with a faint green aura.",
+    effect: "Converts one hostile into an ally.",
+    icon: "target",
+  },
+  {
+    id: "miraculous-sight",
+    name: "Miraculous Sight",
+    jewel: "Both jewels",
+    kwami: "Tikki",
+    type: "Support",
+    cooldown: 30,
+    description:
+      "Reveals weak points, hidden pickups, and the true form of disguised hostiles. The world turns into a diagram.",
+    effect: "Highlights all targets for 30 seconds.",
+    icon: "search",
+  },
+  {
+    id: "cataclysm-shield",
+    name: "Cataclysm Shield",
+    jewel: "Cat Noir's Ring",
+    kwami: "Plagg",
+    type: "Destruction",
+    cooldown: 50,
+    description:
+      "Channels Cataclysm defensively. Anything that hits the shield is destroyed on contact — including the thing that fired it.",
+    effect: "Absorbs one hit and destroys the attacker.",
+    icon: "bolt",
+  },
+  {
+    id: "charm-recall",
+    name: "Charm Recall",
+    jewel: "Ladybug's Earrings",
+    kwami: "Tikki",
+    type: "Support",
+    cooldown: 20,
+    description:
+      "Recalls the Lucky Charm object to your hand from anywhere on the map. No more running back for the one thing that saves the day.",
+    effect: "Teleports the charm to you.",
+    icon: "gem",
+  },
+  {
+    id: "ladybug-cure",
+    name: "Ladybug Cure",
+    jewel: "Ladybug's Earrings",
+    kwami: "Tikki",
+    type: "Healing",
+    cooldown: 100,
+    description:
+      "Mass heals civilians in a 100-metre radius and raises the city's willpower rating. The invasion loses its hostages.",
+    effect: "Heals civilians, raises willpower.",
+    icon: "users",
+  },
+];
+
+export const KWAMI = [
+  {
+    id: "plagg",
+    name: "Plagg",
+    title: "God of Destruction",
+    power: "Cataclysm",
+    color: "#2bff9b",
+    bio: "Cheese-powered, permanently unimpressed, and absolutely lethal. Enables Cataclysm and the shield variant.",
+  },
+  {
+    id: "tikki",
+    name: "Tikki",
+    title: "God of Creation",
+    power: "Lucky Charm",
+    color: "#ff5d6c",
+    bio: "Cookie-powered, endlessly patient, and the smartest being in the room. Enables creation, healing and purification.",
+  },
 ];

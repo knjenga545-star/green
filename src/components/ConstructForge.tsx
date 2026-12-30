@@ -179,7 +179,7 @@ export function ConstructForge() {
   const [count, setCount] = useState(0);
   const [logs, setLogs] = useState<string[]>([
     "> RING LINK ESTABLISHED · OA RELAY 07",
-    "> EMERALD PROTOCOL v2.4.1 · LIMIT ADJUSTER PROFILE OK",
+    "> EMERALD PROTOCOL v2.5.0 · LIMIT ADJUSTER PROFILE OK",
     "> AWAITING CONSTRUCT INPUT",
   ]);
 
@@ -225,7 +225,7 @@ export function ConstructForge() {
               <span className="block text-emerald/70">Pick it. Charge it. Manifest it.</span>
             </>
           }
-          description="A live preview of the in-game forge. Choose a category, tune your willpower, and manifest a hard-light construct. Values below mirror the v2.4.1 balance pass."
+          description="A live preview of the in-game forge. Choose a category, tune your willpower, and manifest a hard-light construct. Values below mirror the v2.5.0 balance pass."
         />
 
         <div className="mt-10 grid gap-4 lg:grid-cols-[1.05fr_0.95fr]">

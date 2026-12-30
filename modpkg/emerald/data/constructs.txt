@@ -1,4 +1,4 @@
-EMERALD PROTOCOL v2.4.1 - CONSTRUCT MANIFEST
+EMERALD PROTOCOL v2.5.0 - CONSTRUCT MANIFEST
 ============================================
 Category   Name                 Key  DMG  RNG   EN   CD
 Weapons    Emerald Fist         LMB   88    8   18  0.8

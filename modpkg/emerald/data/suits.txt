@@ -1,0 +1,22 @@
+EMERALD PROTOCOL v2.5.0 - HOLDER SUIT MANIFEST
+==============================================
+FRAME             ROLE                DEF  FLY  CHG  STL  PERK
+Classic Oan       Balanced field       70   80   75   40  +10% ring recharge while grounded
+Vanguard          Assault plating      88   65   70   35  25% less explosive damage
+Warden            Defence & rescue     96   55   85   30  Bastion Domes cost 20% less charge
+Nightfall         Stealth operations   55   90   60   96  Undetectable by hostile scanners
+Solar Flare       Charge amplification 60   85   98   45  +25% construct damage at full charge
+Miraculous Hybrid Jewel-forged          75   88   80   85  Unlocks the Miraculous power source
+
+UNLOCKS
+  Classic Oan ......... starter suit
+  Vanguard ............ clear Rann
+  Warden .............. clear Okaara
+  Nightfall ........... clear Nok
+  Solar Flare ......... clear Mogo
+  Miraculous Hybrid ... own 2 bases + clear Zamaron
+
+CUSTOMISATION
+  Colours: emerald, teal, violet, crimson, gold, ice
+  Emblems: lantern, star, bolt, shield, ladybug, wing
+  Suits persist in the save file and can be swapped at any base.

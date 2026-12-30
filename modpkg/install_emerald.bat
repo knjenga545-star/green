@@ -1,8 +1,8 @@
 @echo off
 setlocal
-title Emerald Protocol v2.4.1 - File Installer
+title Emerald Protocol v2.5.0 - File Installer
 echo ============================================================
-echo   EMERALD PROTOCOL v2.4.1 - FILE INSTALLER
+echo   EMERALD PROTOCOL v2.5.0 - FILE INSTALLER
 echo   GTA San Andreas 1.0 US + SA Essentials 2.0+
 echo ============================================================
 echo.

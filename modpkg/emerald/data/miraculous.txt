@@ -1,0 +1,27 @@
+EMERALD PROTOCOL v2.5.0 - MIRACULOUS JEWEL PROTOCOL
+====================================================
+JEWELS
+  Cat Noir's Ring ....... destruction (Plagg)
+  Ladybug's Earrings .... creation + healing (Tikki)
+
+POWERS (all unlocked in this build)
+NAME                  JEWEL                 KWAMI          TYPE            CD
+Cataclysm             Cat Noir's Ring       Plagg          Destruction      60s
+Lucky Charm           Ladybug's Earrings    Tikki          Creation         90s
+Miraculous Ladybug    Ladybug's Earrings    Tikki          Healing         120s
+Transformation        Both jewels           Plagg & Tikki  Transformation  300s
+Kwami Bond            Both jewels           Plagg & Tikki  Support          45s
+Akuma Purification    Ladybug's Earrings    Tikki          Creation         75s
+Miraculous Sight      Both jewels           Tikki          Support          30s
+Cataclysm Shield      Cat Noir's Ring       Plagg          Destruction      50s
+Charm Recall          Ladybug's Earrings    Tikki          Support          20s
+Ladybug Cure          Ladybug's Earrings    Tikki          Healing         100s
+
+KWAMI
+  Plagg ... God of Destruction. Cheese-powered. Enables Cataclysm.
+  Tikki ... God of Creation. Cookie-powered. Enables creation, healing, purification.
+
+RULES
+  - Miraculous powers use cooldowns, not willpower charge.
+  - Transformation lasts 5 minutes and boosts all stats by 40%.
+  - The Miraculous Hybrid suit is required to channel both power sources at once.

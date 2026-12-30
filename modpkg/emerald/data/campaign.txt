@@ -1,4 +1,4 @@
-EMERALD PROTOCOL v2.4.1 - INVASION CAMPAIGN
+EMERALD PROTOCOL v2.5.0 - INVASION CAMPAIGN
 ===========================================
 WORLD      FACTION                  THREAT  UNLOCK  MISSION
 Oa         Guardians of the Universe     -     start  The Central Battery

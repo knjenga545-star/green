@@ -1,4 +1,4 @@
-EMERALD PROTOCOL v2.4.1 - DEFAULT CONTROLS
+EMERALD PROTOCOL v2.5.0 - DEFAULT CONTROLS
 ==========================================
 Q    Construct wheel - imagine, then manifest
 F    Equip / cycle hard-light weapon

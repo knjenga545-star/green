@@ -40,7 +40,7 @@ export function Footer({ onDownload }: { onDownload: () => void }) {
         <div className="flex flex-col items-start gap-6 border-b border-white/8 py-14 md:flex-row md:items-center md:justify-between">
           <div>
             <p className="font-mono text-[10px] tracking-[0.24em] text-emerald/70 uppercase">
-              Oath of the Emerald · v2.4.1
+              Oath of the Emerald · v2.5.0
             </p>
             <h2 className="mt-3 max-w-xl font-display text-3xl leading-tight font-semibold text-white sm:text-4xl">
               The ring chose you.

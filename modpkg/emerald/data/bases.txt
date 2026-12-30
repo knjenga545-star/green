@@ -1,0 +1,22 @@
+EMERALD PROTOCOL v2.5.0 - DWELLABLE BASE MANIFEST
+=================================================
+BASE                    CITY          REGION        COST       CAP  RECH  STOR  GARAGE
+Grove Street Safehouse  Los Santos    Ganton        starter     2    1.0x   20    2
+Vinewood Oan Embassy    Los Santos    Vinewood      $250,000    4    1.4x   60    4
+Doherty Ring Works      San Fierro    Doherty       $400,000    3    1.2x   45    6
+The Emerald Suite       Las Venturas  The Strip     $750,000    5    1.6x   80    5
+Truth's Farm            Countryside   Angel Pine    $120,000    3    1.8x   50    3
+Oa Anchorage            Countryside   Mount Chiliad $1,200,000  8    2.2x  120    8
+
+FEATURES
+  Grove Street ....... ring charger, weapon locker, ally cots
+  Vinewood Embassy ... central battery uplink, construct lab, med bay
+  Doherty Ring Works . vehicle construct bay, drone workshop, paint booth
+  Emerald Suite ...... penthouse, casino cover, ally quarters
+  Truth's Farm ....... willpower garden, mystic lab, safehouse
+  Oa Anchorage ....... orbital uplink, construct foundry, ally barracks
+
+RULES
+  - One base is your residence and sets the default recharge rate.
+  - Ring bearers assigned to a base appear there on fast travel.
+  - Bases persist across saves. Max 6 owned.

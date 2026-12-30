@@ -1,13 +1,18 @@
-EMERALD PROTOCOL v2.4.1 - BUILD / PACKAGE NOTES
+EMERALD PROTOCOL v2.5.0 - BUILD / PACKAGE NOTES
 ===============================================
 
 INCLUDED (paste-ready, no compilation needed)
 ---------------------------------------------
   Emerald.ini ........ Limit Adjuster profile (functional)
-  emerald.fxt ........ custom text keys (functional with an FXT loader)
+  emerald.fxt ........ 36 custom text keys (functional with an FXT loader)
   install_emerald.bat  copies files + backs up gta_sa.exe (functional)
   uninstall_emerald.bat restores the backup (functional)
-  emerald/data/*.txt . construct / campaign / control manifests
+  emerald/data/suits.txt ........ holder suit manifest
+  emerald/data/bases.txt ........ dwellable base manifest
+  emerald/data/miraculous.txt ... jewel power manifest
+  emerald/data/constructs.txt ... construct manifest
+  emerald/data/campaign.txt ..... invasion campaign manifest
+  emerald/data/controls.txt ..... default keybinds
   README_FIRST.txt ... full install guide
 
 NOT INCLUDED
@@ -17,11 +22,11 @@ NOT INCLUDED
 
 WHY
 ---
-A GTA San Andreas mod that adds constructs, NPC ring assignment and a
-campaign needs native code. That code must be compiled into a DLL for
-the exact 1.0 US executable. This environment can produce the
-configuration, text, data and installer files, but it cannot compile
-or sign a game binary.
+A GTA San Andreas mod that adds constructs, suits, bases, NPC ring
+assignment, a campaign and a second power source needs native code.
+That code must be compiled into a DLL for the exact 1.0 US executable.
+This environment can produce the configuration, text, data and
+installer files, but it cannot compile or sign a game binary.
 
 WHAT TO DO
 ----------

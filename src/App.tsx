@@ -3,8 +3,11 @@ import { Nav } from "./components/Nav";
 import { Hero } from "./components/Hero";
 import { Features } from "./components/Features";
 import { ConstructForge } from "./components/ConstructForge";
+import { SuitForge } from "./components/SuitForge";
+import { Bases } from "./components/Bases";
 import { RingBearers } from "./components/RingBearers";
 import { Invasion } from "./components/Invasion";
+import { Miraculous } from "./components/Miraculous";
 import { InstallGuide } from "./components/InstallGuide";
 import { FilePackage } from "./components/FilePackage";
 import { Changelog } from "./components/Changelog";
@@ -23,8 +26,11 @@ export default function App() {
         <Hero onDownload={openDownload} />
         <Features />
         <ConstructForge />
+        <SuitForge />
+        <Bases />
         <RingBearers />
         <Invasion />
+        <Miraculous />
         <InstallGuide onDownload={openDownload} />
         <FilePackage />
         <Changelog />

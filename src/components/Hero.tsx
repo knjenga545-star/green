@@ -5,7 +5,7 @@ const STATS = [
   { value: "120+", label: "Hard-light constructs" },
   { value: "26", label: "Recruitable ring bearers" },
   { value: "07", label: "Hostile worlds" },
-  { value: "0", label: "CLEO dependencies" },
+  { value: "02", label: "Power sources" },
 ];
 
 const MARQUEE = [
@@ -171,14 +171,15 @@ export function Hero({ onDownload }: { onDownload: () => void }) {
               </span>
               <span className="h-px w-10 bg-emerald/40" />
               <span className="font-mono text-[10px] tracking-[0.22em] text-fog uppercase">
-                v2.4.1 · Willpower update
+                v2.5.0 · Suits &amp; Miraculous update
               </span>
             </div>
 
             <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-fog sm:text-base">
               Forge <span className="text-white">anything you can imagine</span>. Hand a power
-              ring to any NPC in Los Santos, San Fierro or Las Venturas. Then hold the line while
-              seven hostile worlds try to take Earth — one construct at a time.
+              ring to any NPC in Los Santos. Wear the suit, claim a base, and switch to the{" "}
+              <span className="text-white">Miraculous jewels</span> when the ring isn't enough —
+              then hold the line while seven hostile worlds try to take Earth.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
