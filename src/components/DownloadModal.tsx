@@ -1,5 +1,4 @@
 import { useEffect } from "react";
-import packageUrl from "../assets/EmeraldProtocol_v2.4.1_Files.zip?url";
 import { CopyButton, Icon } from "./ui";
 
 const FILES = [
@@ -114,7 +113,7 @@ export function DownloadModal({ open, onClose }: { open: boolean; onClose: () =>
           </div>
 
           <a
-            href={packageUrl}
+            href="#"
             download="EmeraldProtocol_v2.4.1_Files.zip"
             className="mt-4 flex w-full items-center justify-center gap-2 rounded-full bg-emerald px-4 py-3 font-display text-sm font-semibold text-[#04120b] shadow-[0_0_30px_-12px_rgba(43,255,155,0.9)] transition hover:bg-emerald-soft"
           >
