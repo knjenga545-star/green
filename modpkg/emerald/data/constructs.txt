@@ -1,0 +1,18 @@
+EMERALD PROTOCOL v2.4.1 - CONSTRUCT MANIFEST
+============================================
+Category   Name                 Key  DMG  RNG   EN   CD
+Weapons    Emerald Fist         LMB   88    8   18  0.8
+Weapons    Willpower Cannon     RMB   74  140   32  2.4
+Weapons    Ringblade            F     92    4   14  0.45
+Vehicles   Oan Interceptor      V     68  320   55  12
+Vehicles   Ring Cycle           B     12    0   22  4
+Vehicles   Bulwark Tank         N     84  260   70  18
+Structures Bastion Dome         G      0   60   48  30
+Structures Oan Sentry Turret    T     46  180   26  6
+Structures Colossus Frame       H     96   14   85  45
+Utility    Grapple Line         Q      8  120   10  1.2
+Utility    Hologram Decoy       X      0   30   16  14
+Utility    Scan Pulse           C      0  200   12  20
+
+Hard cap: 64 simultaneous hard-light objects (Emerald.ini).
+Charge scales damage by 0.55x - 1.35x depending on willpower.

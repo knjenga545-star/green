@@ -1,0 +1,18 @@
+EMERALD PROTOCOL v2.4.1 - INVASION CAMPAIGN
+===========================================
+WORLD      FACTION                  THREAT  UNLOCK  MISSION
+Oa         Guardians of the Universe     -     start  The Central Battery
+Qward      Anti-Matter Empire            3     start  First Contact
+Xudar      Xudarian Marauders            4     start  Skyfall over Los Santos
+Rann       Rannian Vanguard              4       1    Siege of Las Venturas
+Okaara     Hive Brood                    5       2    San Fierro Under Siege
+Zamaron    Star Sapphire Choir           3       2    The Violet Oath
+Nok        Nok's Shadow Court            4       3    The Shadow Court
+Mogo       The Living World              5       5    Mogo Doesn't Move
+Earth      Home Front                    5       8    Oath of the Emerald
+
+Rules:
+- Clearing a hostile world unlocks the next tier.
+- Earth unlocks after all seven hostile worlds are secured.
+- Every secured sector reduces the Earth threat meter.
+- Civilians evacuated raise the city willpower rating.

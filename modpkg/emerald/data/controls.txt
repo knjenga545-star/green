@@ -1,0 +1,12 @@
+EMERALD PROTOCOL v2.4.1 - DEFAULT CONTROLS
+==========================================
+Q    Construct wheel - imagine, then manifest
+F    Equip / cycle hard-light weapon
+G    Give or revoke a power ring
+H    Colossus Frame (requires full charge)
+R    Recharge at the nearest Central Battery
+TAB  Ring bearer command menu
+M    Open the invasion campaign map
+V    Summon the Oan Interceptor
+
+All binds are rebindable from the in-game Emerald menu.

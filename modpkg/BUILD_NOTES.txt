@@ -1,0 +1,41 @@
+EMERALD PROTOCOL v2.4.1 - BUILD / PACKAGE NOTES
+===============================================
+
+INCLUDED (paste-ready, no compilation needed)
+---------------------------------------------
+  Emerald.ini ........ Limit Adjuster profile (functional)
+  emerald.fxt ........ custom text keys (functional with an FXT loader)
+  install_emerald.bat  copies files + backs up gta_sa.exe (functional)
+  uninstall_emerald.bat restores the backup (functional)
+  emerald/data/*.txt . construct / campaign / control manifests
+  README_FIRST.txt ... full install guide
+
+NOT INCLUDED
+------------
+  emerald.asi ........ compiled runtime (requires plugin-sdk build)
+  emerald.cleo ....... compiled CLEO scripts (require Sanny Builder)
+
+WHY
+---
+A GTA San Andreas mod that adds constructs, NPC ring assignment and a
+campaign needs native code. That code must be compiled into a DLL for
+the exact 1.0 US executable. This environment can produce the
+configuration, text, data and installer files, but it cannot compile
+or sign a game binary.
+
+WHAT TO DO
+----------
+1. Install the files with install_emerald.bat.
+2. Merge Emerald.ini into your Limit Adjuster config.
+3. Install SA Essentials 2.0+ and III.VC.SA Limit Adjuster 2.1+.
+4. Add the compiled emerald.asi to the game root when you have it.
+5. Launch and check for the EMERALD PROTOCOL ONLINE message.
+
+COMPATIBILITY
+-------------
+  GTA San Andreas 1.0 US (compact) ... required
+  SA Essentials 2.0+ ................ required
+  III.VC.SA Limit Adjuster 2.1+ ..... required
+  ASI Loader ........................ required for the runtime
+  CLEO 4.4 .......................... optional
+  ENB / ReShade ..................... disable while installing
